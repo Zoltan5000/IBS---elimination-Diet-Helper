@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kidney mode · IBS Domination</title>
+  <meta name="description" content="Kidney stone mode: drink enough water, log pain and symptoms, spot patterns and take a clear summary to your doctor. Based on NIDDK and NICE guidance.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="IBS Domination">
+  <link rel="stylesheet" href="css/frames.css?v=20261225a">
+  <link rel="stylesheet" href="css/style.css?v=20261225a">
+</head>
+<body class="mode-kidney">
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><img src="icons/icon.svg" alt="" aria-hidden="true" width="28" height="28"><span>IBS Domination</span><span class="mode-tag">Kidney</span></div>
+    <div class="top-actions">
+    <button type="button" class="icon-btn" id="openSettings" aria-label="Settings and backup">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Zm7.4-2.5a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.7h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5-2.1-1.6Z"/></svg>
+    </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="view" id="k-today" aria-label="Today">
+      <div id="kToday"></div>
+    </section>
+
+    <section class="view" id="k-log" aria-label="Log" hidden>
+      <h1 class="view-title">How are your kidneys?</h1>
+      <form id="kLog" class="card log-form">
+        <div class="log-top"><label>Date <input type="date" id="kDate" required></label></div>
+        <div id="kLogBody"></div>
+        <button type="submit" class="btn primary block">Save log</button>
+      </form>
+    </section>
+
+    <section class="view" id="k-report" aria-label="For your doctor" hidden>
+      <h1 class="view-title">For your doctor</h1>
+      <p class="muted">What you've logged, turned into a short summary and a list of questions to bring to your appointment.</p>
+      <div id="kReport"></div>
+    </section>
+
+    <section class="view" id="k-learn" aria-label="Learn" hidden>
+      <h1 class="view-title">Learn</h1>
+      <p class="muted">What the guidance says about preventing kidney stones, in plain words, with links to the sources.</p>
+      <div id="kLearn"></div>
+      <p class="legal-links"><a href="privacy.html">Privacy Policy</a> · <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a> · <a href="terms.html">Terms of Use</a> <span class="muted">(drafts)</span></p>
+      <p class="legal-links"><a href="https://www.flaticon.com/free-icon/light-bulb_217871" target="_blank" rel="noopener">Light bulb icon by Magnific from Flaticon</a></p>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#today" data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Today</span></a>
+    <a href="#log" data-tab="log" class="tab-log">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke-width="2.6" stroke-linecap="round"/></svg><span>Log</span></a>
+    <a href="#report" data-tab="report">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v4H7zM5 5H4v16h16V5h-1M8 12h8M8 16h5" fill="none" stroke-width="2" stroke-linecap="round"/></svg><span>Doctor</span></a>
+    <a href="#learn" data-tab="learn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5" fill="none" stroke-width="2"/></svg><span>Learn</span></a>
+  </nav>
+</div>
+
+<div class="sheet-backdrop" id="settings" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="sheet-head"><h2 id="settingsTitle">Kidney mode settings</h2><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <p class="muted small">Nothing is uploaded: your logs stay private on this device.</p>
+    <div class="stack">
+      <label class="field">Daily water goal (cups) <input type="number" id="kGoal" min="1" max="30" inputmode="numeric"></label>
+      <label class="field">Cup size <select id="kCup"><option value="250">250 ml</option><option value="240">8 oz (240 ml)</option><option value="330">330 ml</option><option value="500">500 ml bottle</option></select></label>
+      <label class="switch"><span><b>A doctor told me to limit fluids</b><br><span class="muted small">Hides the water goal</span></span><input type="checkbox" id="kLimit"></label>
+      <label class="switch"><span><b>8-bit sounds</b><br><span class="muted small">Coin sounds</span></span><input type="checkbox" id="soundToggle"></label>
+      <hr>
+      <button type="button" class="btn primary block" id="kBackup">Save a backup file</button>
+      <label class="btn ghost block file-btn">Restore from a backup file<input type="file" id="kRestore" accept="application/json,.json"></label>
+      <a class="btn ghost block" href="index.html?program=ibs">Switch to IBS mode</a>
+      <button type="button" class="btn danger block" id="kReset">Start over (erase kidney logs)</button>
+      <p class="legal-links"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> <span class="muted">(drafts)</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/kidney.js?v=20261225a"></script>
+</body>
+</html>

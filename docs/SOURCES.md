@@ -220,6 +220,40 @@ A tester found that "pretzel" was shown as fine. Two causes were fixed:
 - Second listing: the NIDDK [IBS overview](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome) and [treatment](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/treatment) pages ✓
 - Claims ✓: add fiber slowly, 2 to 3 grams a day, to prevent gas and bloating; a doctor may suggest trying a low FODMAP diet for a few weeks
 
+## Kidney stones (kidney mode, December 2026)
+
+Every fact in kidney mode was checked against the source pages themselves on December 25, 2026, and each one appears in at least two of the sources below unless noted.
+
+| Fact in the app | Sources |
+|---|---|
+| Drinking enough, mainly water, is the most important prevention step | NIDDK diet page; NIDDK treatment page; NICE NG118 1.5 |
+| Adults: 2.5 to 3 litres of water a day | NICE NG118 1.5 ("adults to drink 2.5 to 3 litres of water per day") |
+| Six to eight 8-ounce glasses a day unless you have kidney failure | NIDDK diet and treatment pages |
+| Aim for at least 2.5 litres of urine a day | AUA guideline 2014 (Pearle MS, Goldfarb DS, Assimos DG, Curhan G, Denu-Ciocca CJ, Matlaga BR, Monga M, Penniston KL, Preminger GM, Turk TM, White JR), J Urol 192(2):316–324, PMID 24857648; restated in the 2026 AUA update summary. Not quoted: AUA restricts reuse of its guideline text, so the app only states the number and links PubMed. |
+| Add fresh lemon juice; avoid carbonated drinks | NICE NG118 1.5; NIDDK treatment page (citrus drinks contain citrate) |
+| Salt no more than 6 g a day / sodium under 2,300 mg a day | NICE NG118 1.5; NIDDK diet page |
+| Don't restrict calcium; normal 700 to 1,200 mg a day | NICE NG118 1.5; NIDDK diet page ("get enough calcium from foods") |
+| High-oxalate foods: nuts and nut products, peanuts, rhubarb, spinach, wheat bran | NIDDK diet page (one source: NIDDK's own list) |
+| Limit animal protein; swap in beans, dried peas, lentils | NIDDK diet page. NICE says the evidence is inconclusive, and the app says so. |
+| Calcium oxalate stones are the most common type | NIDDK Definition & Facts page |
+| DASH diet lowers risk; being overweight raises it | NIDDK diet page (cites Taylor, Fung, Curhan, JASN 2009) |
+| Symptoms that need a doctor right away | NIDDK Symptoms & Causes page |
+| Vomiting and dehydration may need hospital IV fluids | NIDDK treatment page |
+| Fever or chills with a stone: infected stone, risk of sepsis, emergency | Yoo MJ, Pelletier J, Koyfman A, Long B. Am J Emerg Med 2024;75:137–142, PMID 37950981; NIDDK lists fever and chills as symptoms |
+| Stone analysis; blood calcium test | NICE NG118 1.4 |
+| 24-hour urine test; potassium citrate and other medicines | NIDDK treatment page; NICE NG118 1.6 (potassium citrate) |
+
+Links:
+- NIDDK, Eating, Diet, & Nutrition for Kidney Stones: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition
+- NIDDK, Symptoms & Causes: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes
+- NIDDK, Treatment: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment
+- NIDDK, Definition & Facts: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts
+- NICE NG118 recommendations: https://www.nice.org.uk/guidance/ng118/chapter/Recommendations
+- AUA guideline on PubMed: https://pubmed.ncbi.nlm.nih.gov/24857648/
+- Infected urolithiasis review on PubMed: https://pubmed.ncbi.nlm.nih.gov/37950981/
+
+Still to check: the full 2026 AUA guideline text (auanet.org isn't reachable from the build environment).
+
 ## App data (not medical)
 - Safari's 7-day limit on website storage, and the home-screen exemption: [WebKit blog (2020)](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/), [WebKit tracking prevention](https://webkit.org/tracking-prevention/), and WebKit bug reports ✓
 

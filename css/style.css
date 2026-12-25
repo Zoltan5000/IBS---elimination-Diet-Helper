@@ -993,3 +993,40 @@ details.how summary { font-family: var(--display); font-size: 1.1rem; color: var
 .tile.current, .tile.boss.current { background: #c94e14; }
 .px-foot { color: #fff; }
 .px-badge span { color: #9a9ac9; }
+
+/* ===== Kidney mode ===== */
+.brand .mode-tag { font-family: var(--px-font, "Press Start 2P", monospace); font-style: normal; font-weight: 400; font-size: .5rem; letter-spacing: 0; background: #2563eb; color: #fff; padding: 4px 6px; }
+.k-cups { display: grid; grid-template-columns: repeat(auto-fill, minmax(22px, 1fr)); gap: 5px; margin: 10px 0 2px; }
+.k-cups i { height: 30px; background: var(--surface-2); clip-path: polygon(8% 0, 92% 0, 80% 100%, 20% 100%); position: relative; }
+.k-cups i.on { background: #2563eb; }
+@media (prefers-color-scheme: dark) { .k-cups i.on { background: #60a5fa; } }
+.k-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 4px; }
+.k-chip { position: relative; cursor: pointer; }
+.k-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.k-chip span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; background: var(--surface-2); border: 1.5px solid var(--border); font-weight: 600; font-size: .9rem; clip-path: var(--notch); }
+.k-chip input:checked + span { border-color: #2563eb; background: color-mix(in srgb, #2563eb 16%, var(--surface)); }
+.k-chip input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 1px; }
+.log-form fieldset { border: 0; padding: 0; margin: 14px 0 0; }
+.log-form legend { font-weight: 700; font-size: .92rem; padding: 0; }
+.log-form select, .field select { font: inherit; padding: 10px; min-height: 44px; }
+.k-bars { display: grid; gap: 12px; margin: 10px 0; }
+.k-bar > span { font-weight: 700; font-size: .92rem; }
+.k-bar-track { display: grid; gap: 3px; margin: 4px 0; }
+.k-bar-track i { display: block; height: 8px; min-width: 2px; background: var(--bad); }
+.k-bar-track i.calm { background: var(--muted); opacity: .5; }
+.k-bar small { color: var(--muted); }
+.k-q { padding-left: 20px; }
+.k-q li { margin: 0 0 10px; }
+.k-report { white-space: pre-wrap; font: .82rem/1.5 ui-monospace, "SF Mono", Menlo, monospace; background: var(--surface-2); padding: 12px; margin: 8px 0 0; max-height: 320px; overflow: auto; }
+.center { text-align: center; }
+.mode-kidney .hud { justify-content: space-around; }
+.mode-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media print {
+  .mode-kidney .view { display: none !important; }
+  .mode-kidney #k-report { display: block !important; }
+  .mode-kidney #k-report .btn-row, .mode-kidney #k-report .field { display: none; }
+  .k-report { max-height: none; overflow: visible; background: none; }
+}
+.mode-card { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+.mode-card > span:nth-child(2) { flex: 1; }
+.mode-card .f-icon { width: 40px; height: 40px; display: grid; place-items: center; font-size: 1.3rem; background: var(--surface-2); flex: none; }

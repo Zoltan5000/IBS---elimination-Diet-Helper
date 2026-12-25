@@ -393,6 +393,7 @@
       html += founderHTML() +
         '<div class="welcome"><h1>Find out which foods trigger your IBS</h1>' +
         '<p>IBS Domination coaches you through the low FODMAP elimination diet, the approach developed at Monash University, tested by universities in the UK, US and Europe, and recommended in gastroenterology guidelines. It takes about 3 months, and the app tells you what to do each day.</p></div><!--nudge-->' +
+        '<a class="card mode-card" href="kidney.html"><span class="f-icon">💧</span><span><b>Here because of kidney stones?</b><br><span class="muted small">Kidney mode helps you drink enough, track pain and get ready for your doctor.</span></span><span aria-hidden="true">→</span></a>' +
         '<div class="card jump-card"><h2>Already on your way?</h2><p>Maybe you\'ve been tracking your symptoms for a while, or you\'re already on a low FODMAP diet and finding it hard to stick to. You don\'t have to start over. Tell us where you are and we\'ll pick it up from there.</p>' +
         '<div class="btn-row"><button type="button" class="btn ghost" data-act="jumpin">Jump in where I am</button></div></div>' +
         '<div class="card task" id="readyCard"><div class="card-head"><h2><span class="step-tile" aria-label="Step 1">1</span>Check with your doctor first</h2><span class="muted small">' + done + ' of ' + CHECKS.length + '</span></div>' +
