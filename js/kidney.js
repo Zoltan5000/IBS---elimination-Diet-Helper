@@ -395,7 +395,7 @@
       '<li>Pearle MS, Goldfarb DS, Assimos DG, Curhan G, Denu-Ciocca CJ, Matlaga BR, Monga M, Penniston KL, Preminger GM, Turk TM, White JR. <em>Medical management of kidney stones: AUA guideline.</em> J Urol. 2014;192(2):316–324. <a href="' + SRC.aua + '" target="_blank" rel="noopener">PubMed 24857648 ↗</a> (The AUA published an updated guideline in 2026.)</li>' +
       '<li>Yoo MJ, Pelletier J, Koyfman A, Long B. <em>High risk and low prevalence diseases: Infected urolithiasis.</em> Am J Emerg Med. 2024;75:137–142. <a href="' + SRC.infected + '" target="_blank" rel="noopener">PubMed 37950981 ↗</a></li>' +
       '</ol><p>This is general information, not medical advice. It doesn\'t replace your doctor.</p></div>' +
-      '<div class="card"><h2>Switch program</h2><p class="muted small">Your kidney logs stay saved when you switch.</p><a class="btn ghost block" href="index.html?program=ibs">Go to IBS mode</a></div>';
+      '<div class="card"><h2>Switch program</h2><p class="muted small">Your kidney logs stay saved when you switch.</p><div class="mode-switch"><a class="btn ghost" href="index.html?program=ibs">IBS mode</a><a class="btn ghost" href="migraine.html">Migraine mode</a></div></div>';
   }
 
   /* ---------- routing and events ---------- */

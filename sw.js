@@ -1,6 +1,6 @@
 /* Offline support: cache the app shell; always try the network first so updates arrive. */
-var CACHE = 'ibs-diet-helper-20261225a';
-var SHELL = ['./', 'index.html', 'kidney.html', 'js/kidney.js?v=20261225a', 'css/frames.css?v=20261225a', 'css/style.css?v=20261225a', 'js/app.js?v=20261225a', 'js/features.js?v=20261225a', 'js/fodmap-data.js?v=20261225a',
+var CACHE = 'ibs-diet-helper-20261230a';
+var SHELL = ['./', 'index.html', 'kidney.html', 'js/kidney.js?v=20261230a', 'migraine.html', 'js/migraine.js?v=20261230a', 'css/frames.css?v=20261230a', 'css/style.css?v=20261230a', 'js/app.js?v=20261230a', 'js/features.js?v=20261230a', 'js/fodmap-data.js?v=20261230a',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/light-bulb.png', 'fonts/press-start-2p-latin.woff2', 'fonts/barlow-condensed-latin-700-normal.woff2', 'fonts/barlow-condensed-latin-800-italic.woff2', 'privacy.html', 'terms.html', 'consumer-health-data.html'];
 
 self.addEventListener('install', function (e) {

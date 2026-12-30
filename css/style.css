@@ -1030,3 +1030,19 @@ details.how summary { font-family: var(--display); font-size: 1.1rem; color: var
 .mode-card { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
 .mode-card > span:nth-child(2) { flex: 1; }
 .mode-card .f-icon { width: 40px; height: 40px; display: grid; place-items: center; font-size: 1.3rem; background: var(--surface-2); flex: none; }
+
+/* ===== Migraine mode ===== */
+.seg.seg-2 { grid-template-columns: repeat(2, 1fr); }
+.seg.seg-3 { grid-template-columns: repeat(3, 1fr); }
+.k-bar-track i.m { background: #7c3aed; }
+@media (prefers-color-scheme: dark) { .k-bar-track i.m { background: #c084fc; } }
+.mode-migraine .hud { justify-content: space-around; }
+.mode-migraine .k-chip input:checked + span { border-color: #7c3aed; background: color-mix(in srgb, #7c3aed 16%, var(--surface)); }
+.mode-migraine .brand .mode-tag { background: #7c3aed; }
+.urgent-q legend { color: var(--bad); }
+.k-bar .btn.small { margin-top: 6px; }
+@media print {
+  .mode-migraine .view { display: none !important; }
+  .mode-migraine #m-report { display: block !important; }
+  .mode-migraine #m-report .btn-row, .mode-migraine #m-report .field, .mode-migraine #m-report .k-bar .btn { display: none; }
+}

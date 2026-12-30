@@ -254,6 +254,29 @@ Links:
 
 Still to check: the full 2026 AUA guideline text (auanet.org isn't reachable from the build environment).
 
+## Migraine (migraine mode, December 2026)
+
+Checked against NICE CG150 (read in full, last updated June 3, 2025) and the PubMed abstracts below on December 30, 2026.
+
+| Fact in the app | Sources |
+|---|---|
+| Keep a headache diary for at least 8 weeks: frequency, duration, severity, symptoms, all medicines, possible triggers, link to periods | NICE CG150 1.1.3, 1.1.4; use it to monitor treatment, 1.3.1 |
+| Menstrual-related migraine is diagnosed from at least 2 cycles of diary | NICE CG150 1.2 (menstrual-related migraine) |
+| Medication overuse headache: triptans, opioids, ergots or combination painkillers on 10+ days a month, or paracetamol, aspirin or an NSAID on 15+ days a month, for 3+ months | NICE CG150 1.2.7; treated by withdrawing the overused medicine (NICE, medication overuse headache section) |
+| Warning signs: sudden onset peaking within 5 minutes, new neurological deficit, worsening with fever, recent head injury, a big change in the headache | NICE CG150 1.1.1; SNNOOP10 red flags (Do TP, Remmers A, Schytz HW, Schankin C, Nelson SE, Obermann M, Hansen JM, Sinclair AJ, Gantenbein AR, Schoonman GG. Neurology 2019;92(3):134–144, PMID 30587518) |
+| Typical aura: flickering lights, spots or lines, partial loss of vision, numbness or pins and needles, speech disturbance | NICE CG150 1.2 |
+| Don't routinely offer combined hormonal contraception with migraine with aura | NICE CG150 (combined hormonal contraceptive use) |
+| Trigger percentages (stress 79.7%, hormones in women 65.1%, not eating 57.3%, weather 53.2%, sleep disturbance 49.8%, perfume or odour 43.7%, neck pain 38.4%, lights 38.1%, alcohol 37.8%, smoke 35.7%, sleeping late 32.0%, heat 30.3%, food 26.9%, exercise 22.1%); 75.9% reported triggers | Kelman L. Cephalalgia 2007;27(5):394–402, PMID 17403039 (one study of 1,207 patients; quoted exactly) |
+| Alcohol and caffeine are the most common diet triggers; overall evidence is low quality | Hindiyeh NA, Zhang N, Farrar M, Banerjee P, Lombard L, Aurora SK. Headache 2020;60(7):1300–1316, PMID 32449944; Poboży T, Janowski K, Michalak K, Poboży K, Domańska-Poboża J, Konarski W, Chuść I. Nutrients 2025;17(21):3471, PMID 41228543 |
+| Caffeine withdrawal and MSG (in liquid) have the strongest provocation evidence; aspartame mixed (2 positive, 2 negative); gluten, histamine foods and alcohol modest, observational | Martin VT, Vij B. Headache 2016;56(9):1543–1552, PMID 27699780 |
+| Mediterranean-style eating linked to fewer migraine days (observational) | Poboży et al. 2025, PMID 41228543 |
+
+App design choices, not medical claims: the 4-week one-at-a-time trigger test, counting a trigger for headaches on the same or next day, and the "heads up" shown 2 days before each NICE medicine threshold.
+
+Links:
+- NICE CG150 recommendations: https://www.nice.org.uk/guidance/cg150/chapter/Recommendations
+- https://pubmed.ncbi.nlm.nih.gov/17403039/ · https://pubmed.ncbi.nlm.nih.gov/32449944/ · https://pubmed.ncbi.nlm.nih.gov/27699780/ · https://pubmed.ncbi.nlm.nih.gov/41228543/ · https://pubmed.ncbi.nlm.nih.gov/30587518/
+
 ## App data (not medical)
 - Safari's 7-day limit on website storage, and the home-screen exemption: [WebKit blog (2020)](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/), [WebKit tracking prevention](https://webkit.org/tracking-prevention/), and WebKit bug reports ✓
 
